@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.1] - 2026-12-03
+
+- Dependabot security-update configuration and release synchronization; no changes to policy evaluation.
+
 This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
 ## [0.1.0] — 2026-11-09
