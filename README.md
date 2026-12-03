@@ -78,7 +78,7 @@ netpol-contract-guard compare \
 Exemplo resumido:
 
 ```text
-NetPol ContractGuard 0.1.0 | mode=compare | gate=blocked
+NetPol ContractGuard 0.1.1 | mode=compare | gate=blocked
 contracts=5 violations=1
 FAIL [critical] ROGUE_TO_DB_DENY: data/rogue -> data/db TCP/5432 expected=deny actual=allow drift=new-exposure
 ```
